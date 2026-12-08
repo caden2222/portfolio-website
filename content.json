@@ -9,7 +9,7 @@
       "slug": "wellness",
       "number": "01",
       "category": "Software / Backend development",
-      "title": "Wellness Gamification",
+      "title": "Pet Guardian — Wellness Gamification",
       "short": "A backend for wellness challenges, with completion tracking, badges and virtual pets.",
       "stack": [
         "Node.js",
@@ -23,7 +23,8 @@
         "Use MySQL to store users, challenges and rewards.",
         "Use JWT authentication and bcrypt password hashing."
       ],
-      "limitation": "This is an academic project; it is not presented as a production service."
+      "limitation": "This is an academic project; it is not presented as a production service.",
+      "repository": "https://github.com/caden2222/pet-guardian-website"
     },
     {
       "slug": "sentiment",
