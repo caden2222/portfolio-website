@@ -6,8 +6,28 @@
   "linkedin": "https://www.linkedin.com/in/caden-toh-wei-jie/",
   "projects": [
     {
-      "slug": "sentiment",
+      "slug": "wellness",
       "number": "01",
+      "category": "Software / Backend development",
+      "title": "Wellness Gamification",
+      "short": "A backend for wellness challenges, with completion tracking, badges and virtual pets.",
+      "stack": [
+        "Node.js",
+        "Express",
+        "MySQL",
+        "JWT"
+      ],
+      "contribution": "I developed a backend for a wellness gamification application, working with user accounts, challenges, completion tracking, badges and virtual pets.",
+      "approach": [
+        "Build REST API routes with Express.",
+        "Use MySQL to store users, challenges and rewards.",
+        "Use JWT authentication and bcrypt password hashing."
+      ],
+      "limitation": "This is an academic project; it is not presented as a production service."
+    },
+    {
+      "slug": "sentiment",
+      "number": "02",
       "category": "Models / Natural language processing",
       "title": "Customer Review Sentiment Analysis",
       "short": "From pizza reviews to sentiment patterns. Exploring recurrent models through text preprocessing, tuning and baseline comparison.",
@@ -31,7 +51,7 @@
     },
     {
       "slug": "powerbi",
-      "number": "02",
+      "number": "03",
       "category": "Data / Visual analytics",
       "title": "Graduate Employment & Salary Trends",
       "short": "Exploring graduate outcomes across institutions from 2018–2023, with salary comparisons and a closer look at employment cohorts.",
@@ -54,7 +74,7 @@
     },
     {
       "slug": "sql",
-      "number": "03",
+      "number": "04",
       "category": "Software / Data engineering",
       "title": "SQL ETL & Data Warehouse",
       "short": "Organising library loan data into a MySQL star-schema warehouse, from cleaning and transformation to borrowing-pattern queries.",
@@ -78,7 +98,7 @@
     },
     {
       "slug": "analogy",
-      "number": "04",
+      "number": "05",
       "category": "Software / Learning interface",
       "title": "Analogy Tutor",
       "short": "A learning-interface prototype for query, key and value concepts, with separate scripted and generated reply modes.",
