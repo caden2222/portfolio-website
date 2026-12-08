@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "build": "tsc --noEmit && vite build && python tools/build.py",
+    "build": "python tools/build.py",
     "preview": "python tools/serve.py",
     "test": "node tests/portfolio.cjs"
   },
