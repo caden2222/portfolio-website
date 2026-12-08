@@ -17,7 +17,7 @@ The build writes the static site to `dist/`. Open the local URL printed by the p
 
 - Edit project titles, summaries and detail text in `content.json`.
 - Edit the page layout and background sections in `tools/build.py`.
-- Edit visual styles and responsive layout in `style.css`.
+- Edit visual styles and responsive layout in `portfolio-20261208.css`.
 - Run `npm run build` after changes and commit the generated HTML.
 
 The current resume is available on request by email. The older `assets/resume.pdf` is intentionally excluded from the published build. The previous interactive showcase browser tests in `tests/portfolio.cjs` describe the retired design and are not applicable to this simplified version.
